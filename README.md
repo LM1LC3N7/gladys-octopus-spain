@@ -21,6 +21,8 @@ real Octopus España account yet.
 
 Documentation: [English](docs/en.md) · [Français](docs/fr.md).
 
+Octopus Energy and its logo are trademarks of Octopus Energy España, S.L.U. This integration is unofficial and is not affiliated with, endorsed or sponsored by Octopus Energy España, S.L.U.
+
 ## Development
 
 ```bash

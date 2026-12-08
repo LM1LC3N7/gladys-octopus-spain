@@ -16,6 +16,8 @@ officielle d'Octopus España (`api.oees-kraken.energy`) et donne à Gladys :
 requête qui n'est pas une lecture est la connexion. **Elle n'a jamais été testée avec un vrai compte Octopus España pour l'instant** : construite d'après l'API publiée
 et les requêtes de ha-octopus-spain.
 
+Octopus Energy et son logo sont des marques d'Octopus Energy España, S.L.U. Cette intégration est non officielle, sans lien avec Octopus Energy España, S.L.U. ni approuvée par Octopus Energy España, S.L.U.
+
 ## Mise en route
 
 1. Installez l'intégration depuis le store de Gladys, ouvrez sa configuration.

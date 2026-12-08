@@ -36,6 +36,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (Constantine the Octopus logomark) from the inline SVG in the header of https://octopusenergy.es/; Octopus Energy España, S.L.U. read in the footer of https://octopusenergy.es/ (no brand rule found).
+
 - **Version 0.1.0** set by hand (package, lock, manifest, image tag) when
   leaving the template; the Release workflow owns it from now on.
 - **`gladys_version: ">=5.3.0"`** and **`countries: ["ES"]`** (Louis'

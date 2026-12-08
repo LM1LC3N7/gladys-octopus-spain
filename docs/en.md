@@ -14,6 +14,8 @@ GraphQL API of Octopus España (`api.oees-kraken.energy`) and gives Gladys:
 **Read-only**: nothing is ever changed on your account; the only request that
 is not a read is the login. **It has never been tested with a real Octopus España account yet**: built from the published API and the queries of ha-octopus-spain.
 
+Octopus Energy and its logo are trademarks of Octopus Energy España, S.L.U. This integration is unofficial and is not affiliated with, endorsed or sponsored by Octopus Energy España, S.L.U.
+
 ## Setup
 
 1. Install the integration from the Gladys store, open its configuration.
