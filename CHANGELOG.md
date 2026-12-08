@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Octopus Energy (with its trademark notice)
@@ -42,6 +44,7 @@ the notes of the version's GitHub Release.
   the test button.
 - Device ids are an HMAC of the CUPS under a key kept in the Gladys config.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-octopus-spain/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-octopus-spain/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-octopus-spain/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-octopus-spain/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-octopus-spain/releases/tag/v0.1.1
